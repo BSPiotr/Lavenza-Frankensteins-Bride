@@ -69,8 +69,6 @@ The reply above is a sample written for this page and rendered in [Regex Pipette
 
 Colored Dialogue and Pop in Graphics start on, and Peril starts off. All three are optional.
 
-**Recommended settings:** Temp 0.8, Top P 0.95. This tends to force the model to remember the tracker correctly, but you may have good results with higher temps if you don't care as much about fidelity (looking at you GLM).
-
 > **Card fidelity is king**, because it gives the model the most creativity. THIS MEANS THAT SLOP CARDS GET SLOP OUTPUTS. You have been warned.
 
 ### Clean Ledger button (optional)
